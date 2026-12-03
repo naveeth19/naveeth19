@@ -26,6 +26,7 @@ human evaluation.
 | [ai-code-evaluation](https://github.com/naveeth19/ai-code-evaluation) | Ten problems comparing competing solutions on correctness, complexity and defects |
 | [debugging-and-testing-lab](https://github.com/naveeth19/debugging-and-testing-lab) | Twenty defects with failing tests, root causes and fixes |
 | [llm-response-evaluation](https://github.com/naveeth19/llm-response-evaluation) | Eight-dimension rubric and review workflow for model responses |
+| [software-architecture-comparisons](https://github.com/naveeth19/software-architecture-comparisons) | Eight engineering trade-offs with tested code and benchmarks |
 
 ## Engineering philosophy
 - Correct before fast; measure before optimising.
